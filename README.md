@@ -1,4 +1,4 @@
-# Majd Router Manager 
+# Rabea Router Manager 
 
 **الوصف** 
 ---
@@ -44,7 +44,7 @@
 
 ## 📦 الملفات المهمة:
 
-* `majd_router_manager.dart`: كلاس مخصص لإدارة كل أنواع التنقل (go, goNamed, goReplace, goRemoveUntil, ...).
+* `rabea_router_manager.dart`: كلاس مخصص لإدارة كل أنواع التنقل (go, goNamed, goReplace, goRemoveUntil, ...).
 * `routes/app_routes.dart`: جميع المسارات المسماة للمشروع.
 * `routes/app_pages.dart`: خرائط Route مع جميع الشاشات.
 * `screen/`: مجلد يحتوي على كل الشاشات (`HomeScreen`, `ProfileScreen`, `SettingsScreen`).
